@@ -1,11 +1,19 @@
-# Project Name - Pace University Capstone Project
+# The Great Escape - Pace University Capstone Project 
+School of Seidenberg, Pace University\
+CS 691 - Capstone Project\
+Prof. Kshitij Sharma
 
 ***
-
 ## Project Description
+[View Project Description as PDF](-) | [Download Project Description as Word Document](-)
+### Project Overview
 
-[View Project Description as Word here](https://docs.google.com/document/d/e/2PACX-1vTZqm489FsC8JTbUDEMCAxqavSDwmtKe4BVJlVOV_Wa_tMNkbKRfIjME5oCzWiAYLsVDHiR6B9X5lNb/pub)
+***
+"The Great Escape" reinvents traditional game design by prioritizing fresh, unconventional gameplay, focusing on seamlessly integrating puzzle-solving mechanics into narrative and gameplay. The game encourages creative thinking, rewarding players for innovative solutions and adaptability. With dynamic difficulty adjustments, the AI responds to players' evolving skills, presenting increasingly complex challenges to prevent monotony and keep the gaming experience engaging and thought-provoking at every turn.
 
+### Key Features
+The key features of the EasyWay web application include:\
+(tbc...)
 ***
 
 ## Team Members
@@ -56,47 +64,15 @@
 ***
 
 ## Project Design
-
-
-An overview of how you are going to implement this project goes here
-
+### Architecture Overview\
+(tbc...)
 ***
-
 ### Languages and Tools
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
-
-For icons please refer - https://devicon.dev
-
 ***
-
-
-## CS691 - Spring 2024 Deliverables
-
-
+## Deliverables
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]()
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://docs.google.com/presentation/d/e/2PACX-1vRc-MYXeRV5YulpMeZzd8fC8rgV0rW5zGAHPxhJmRZCkFT0yp967rssraR2lvJNC1c42oyaIW8Sibrg/pub?start=true&loop=false&delayms=3000)
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-
-
-### Sprint Burndown Charts and Completed Tasks
-
-1. [Deliverable 1 Completed Tasks]()
-
-### Team Working Agreement
-
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
-
-
-***
-
-
-## Additional Project Artifacts
-
-### Product Personas
-[Persona 1]()
-<br/>
-[Persona 2]()
-<br/>
-[Persona 3]()
+Sprint 0
+> Jan 24, 2024 - Feb 07, 2024
+1. [Watch Deliverable 1 Presentation Video](-) | [Click here to download video File](-)\
+1a. [View Deliverable 1 Presentation Slides as PowerPoint](https://docs.google.com/presentation/d/18g1mzxqDhAjlou-go45pQ8cH2gk0a7dh3dxd3373abg/edit#slide=id.g2b798482716_0_27)\
+1b. [Download Deliverable 1 Presentation Slides as PowerPoint](-)
