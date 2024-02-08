@@ -73,6 +73,6 @@ The key features of the EasyWay web application include:\
 ### Presentations (Sprint Reviews)
 Sprint 0
 > Jan 24, 2024 - Feb 07, 2024
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/tguiM3U-sdk) 
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/tguiM3U-sdk)\
 1a. [View Deliverable 1 Presentation Slides as PowerPoint](https://docs.google.com/presentation/d/18g1mzxqDhAjlou-go45pQ8cH2gk0a7dh3dxd3373abg/edit#slide=id.g2b798482716_0_27)\
 1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%200/Sprint0%20presetation.pdf)
