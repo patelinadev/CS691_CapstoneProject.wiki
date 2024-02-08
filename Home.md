@@ -64,7 +64,7 @@ The key features of the EasyWay web application include:\
 ***
 
 ## Project Design
-### Architecture Overview\
+### Architecture Overview\ 
 (tbc...)
 ***
 ### Languages and Tools
