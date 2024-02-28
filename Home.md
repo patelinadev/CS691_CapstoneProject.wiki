@@ -83,8 +83,41 @@ The key features of the EasyWay web application include:\
 ***
 ## Deliverables
 ### Presentations (Sprint Reviews)
-Sprint 0
+#### Sprint 0
 > Jan 24, 2024 - Feb 07, 2024
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/tguiM3U-sdk)\
 1a. [View Deliverable 1 Presentation Slides as PowerPoint](https://docs.google.com/presentation/d/18g1mzxqDhAjlou-go45pQ8cH2gk0a7dh3dxd3373abg/edit#slide=id.g2b798482716_0_27)\
 1b. [Download Deliverable 1 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%200/Sprint0%20presetation.pdf)
+#### Sprint 1
+> Feb 08, 2024 - Feb 29, 2024
+1. [Watch Deliverable 1 Presentation Video]()
+<br />1a. [View Deliverable 1 Presentation Slides online](https://docs.google.com/presentation/d/e/2PACX-1vQQEYfLhGG6jQYshZKyJjV266eYxrShUmLUfwPwFEPb0o3bMtJyqWkencj0aRUaweNN8GbYQPl-gv7V/pub?start=true&loop=false&delayms=3000)
+<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+***
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Deliverable 1 Completed Tasks](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%201%20-%20completed%20task.png)
+2. [Deliverable 1 Burndown Chart](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/burndown-sprint1.png)
+
+### Team Working Agreement
+
+[Watch Team Working Agreement online](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Team%20Working%20Agreement/Teamwork%20Agreement.pdf) 
+
+***
+
+
+
+
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Product%20Personas/persona%201.png)
+<br/>
+[Persona 2](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Product%20Personas/persona%202.png)
+<br/>
+[Persona 3](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Product%20Personas/persona%203.png)
+
+
+### User Stories
+
+[View User Stories and Acceptance Criteria online](https://github.com/lialazyoaf/CS691_CapstoneProject/issues?q=is%3Aopen+is%3Aissue+label%3A%22User+Story%22) 
