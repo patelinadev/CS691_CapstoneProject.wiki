@@ -90,7 +90,7 @@ The key features of the EasyWay web application include:\
 1b. [Download Deliverable 1 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%200/Sprint0%20presetation.pdf)
 #### Sprint 1
 > Feb 08, 2024 - Feb 29, 2024
-1. [Watch Deliverable 1 Presentation Video]()
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/3MIJnGXC2wk)
 <br />1a. [View Deliverable 1 Presentation Slides online](https://docs.google.com/presentation/d/e/2PACX-1vQQEYfLhGG6jQYshZKyJjV266eYxrShUmLUfwPwFEPb0o3bMtJyqWkencj0aRUaweNN8GbYQPl-gv7V/pub?start=true&loop=false&delayms=3000)
 <br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 ***
