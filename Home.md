@@ -12,8 +12,26 @@ Prof. Kshitij Sharma
 "The Great Escape" reinvents traditional game design by prioritizing fresh, unconventional gameplay, focusing on seamlessly integrating puzzle-solving mechanics into narrative and gameplay. The game encourages creative thinking, rewarding players for innovative solutions and adaptability. With dynamic difficulty adjustments, the AI responds to players' evolving skills, presenting increasingly complex challenges to prevent monotony and keep the gaming experience engaging and thought-provoking at every turn.
 
 ### Key Features
-The key features of the EasyWay web application include:\
-(tbc...)
+The key features of the EasyWay web application include:
+1. **Innovative Gameplay**: The game offers fresh and unconventional gameplay mechanics, breaking away from traditional norms to provide a unique gaming experience.
+
+2. **Narrative Integration**: Emphasizes seamless integration of puzzle-solving mechanics into the narrative, enhancing immersion and storytelling.
+
+3. **Creative Freedom**: Encourages players to think creatively and outside the box, rewarding them for innovative solutions rather than relying solely on predetermined strategies.
+
+4. **Adaptive AI**: Features dynamic difficulty adjustments where the AI responds to players' evolving skills, ensuring that challenges remain engaging and tailored to the player's level of expertise.
+
+5. **Complex Challenges**: Presents increasingly complex challenges to prevent monotony and maintain player engagement, offering a thought-provoking experience at every stage of the game.
+
+6. **Interactive Narrative**: Provides an interactive narrative experience where player choices impact the storyline and outcomes, enhancing replay value and player agency.
+
+7. **Exploration**: Allows players to explore diverse environments filled with hidden secrets and interactive elements, promoting discovery and experimentation.
+
+8. **Puzzle Variety**: Offers a wide range of puzzles with varying difficulties and mechanics, catering to different player preferences and skill levels.
+
+9. **Dynamic Gameplay**: Promotes adaptability by incorporating dynamic elements such as changing environments, unexpected events, and evolving obstacles, keeping players on their toes.
+
+10. **Engaging Storyline**: Features a compelling storyline filled with twists, turns, and unexpected revelations, driving player curiosity and investment in the game world.
 ***
 
 ## Team Members
@@ -84,20 +102,30 @@ The key features of the EasyWay web application include:\
 ## Deliverables
 ### Presentations (Sprint Reviews)
 #### Sprint 0
-> Jan 24, 2024 - Feb 07, 2024
+> Jan 24, 2024 - Feb 08, 2024
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/tguiM3U-sdk)\
 1a. [View Deliverable 1 Presentation Slides as PowerPoint](https://docs.google.com/presentation/d/18g1mzxqDhAjlou-go45pQ8cH2gk0a7dh3dxd3373abg/edit#slide=id.g2b798482716_0_27)\
 1b. [Download Deliverable 1 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%200/Sprint0%20presetation.pdf)
 #### Sprint 1
 > Feb 08, 2024 - Feb 29, 2024
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/3MIJnGXC2wk)
-<br />1a. [View Deliverable 1 Presentation Slides online](https://docs.google.com/presentation/d/e/2PACX-1vQQEYfLhGG6jQYshZKyJjV266eYxrShUmLUfwPwFEPb0o3bMtJyqWkencj0aRUaweNN8GbYQPl-gv7V/pub?start=true&loop=false&delayms=3000)
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 1 Presentation Slides online](https://docs.google.com/presentation/d/e/2PACX-1vQQEYfLhGG6jQYshZKyJjV266eYxrShUmLUfwPwFEPb0o3bMtJyqWkencj0aRUaweNN8GbYQPl-gv7V/pub?start=true&loop=false&delayms=3000)\
+1b. [Download Deliverable 1 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Slides/Sprint1-slides.pdf)
+#### Sprint 2
+> Feb 29, 2024 - March 21, 2024
+1. [Watch Deliverable 1 Presentation Video](-)
+<br />1a. [View Deliverable 1 Presentation Slides online](https://docs.google.com/presentation/d/e/2PACX-1vTWJD6Fncy098rdAAyDNXabFKKPvH-NT4mCRIcEUjwb2j2O4BAjAqXIulpEw_crZg_e_Rf-TbIrfCK1/pub?start=true&loop=false&delayms=3000)\
+1b. [Download Deliverable 1 Presentation Slides as PDF](-)
 ***
 ### Sprint Burndown Charts and Completed Tasks
-
-1. [Deliverable 1 Completed Tasks](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%201%20-%20completed%20task.png)
-2. [Deliverable 1 Burndown Chart](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/burndown-sprint1.png)
+#### Sprint 0
+1. [Deliverable 0 Completed Tasks](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%200%20-%20completed%20task.png)
+#### Sprint 1
+2. [Deliverable 1 Completed Tasks](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%201%20-%20completed%20task.png)
+3. [Deliverable 1 Burndown Chart](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/burndown-sprint1.png)
+#### Sprint 2
+4. [Deliverable 2 Completed Tasks](-)
+5. [Deliverable 2 Burndown Chart](-)
 
 ### Team Working Agreement
 
