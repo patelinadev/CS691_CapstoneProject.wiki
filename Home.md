@@ -113,10 +113,10 @@ The key features of the EasyWay web application include:
 <br />1b. [Download Deliverable 1 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Slides/Sprint1-slides.pdf)
 #### Sprint 2
 > Feb 29, 2024 - March 21, 2024
-1. [Watch Deliverable 1 Presentation Video](-)
-<br />1a. [View Deliverable 1 Presentation Slides online](https://docs.google.com/presentation/d/e/2PACX-1vTWJD6Fncy098rdAAyDNXabFKKPvH-NT4mCRIcEUjwb2j2O4BAjAqXIulpEw_crZg_e_Rf-TbIrfCK1/pub?start=true&loop=false&delayms=3000)
-<br />1b. [Download Deliverable 1 Presentation Slides as PDF](-)
-2. [View Technical Paper as PDF](-)
+1. [Watch Deliverable 2 Presentation Video](https://youtu.be/PZVvaPC4K34)
+<br />1a. [View Deliverable 2 Presentation Slides online](https://docs.google.com/presentation/d/e/2PACX-1vTWJD6Fncy098rdAAyDNXabFKKPvH-NT4mCRIcEUjwb2j2O4BAjAqXIulpEw_crZg_e_Rf-TbIrfCK1/pub?start=true&loop=false&delayms=3000)
+<br />1b. [Download Deliverable 2 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Slides/sprint2-slides.pdf)
+2. [View Technical Paper as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/The%20Great%20Escape%20Technical%20Paper.pdf)
 ***
 ### Sprint Burndown Charts and Completed Tasks
 #### Sprint 0
@@ -125,8 +125,8 @@ The key features of the EasyWay web application include:
 2. [Deliverable 1 Completed Tasks](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%201%20-%20completed%20task.png)
 3. [Deliverable 1 Burndown Chart](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/burndown-sprint1.png)
 #### Sprint 2
-4. [Deliverable 2 Completed Tasks](-)
-5. [Deliverable 2 Burndown Chart](-)
+4. [Deliverable 2 Completed Tasks](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%202%20-%20completed%20task.png)
+5. [Deliverable 2 Burndown Chart](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%202%20-%20burndown.png)
 
 ### Team Working Agreement
 
