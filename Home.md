@@ -116,6 +116,10 @@ The key features of the EasyWay web application include:
 1. [Watch Deliverable 2 Presentation Video](https://youtu.be/PZVvaPC4K34)
 <br />1a. [View Deliverable 2 Presentation Slides online](https://docs.google.com/presentation/d/e/2PACX-1vTWJD6Fncy098rdAAyDNXabFKKPvH-NT4mCRIcEUjwb2j2O4BAjAqXIulpEw_crZg_e_Rf-TbIrfCK1/pub?start=true&loop=false&delayms=3000)
 <br />1b. [Download Deliverable 2 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Slides/sprint2-slides.pdf)
+#### Sprint 3
+> March 21, 2024 - April 25, 2024
+1. [Watch Deliverable 2 Presentation Video](-)
+<br />1b. [Download Deliverable 2 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Slides/Sprint3-slides.pdf)
 2. [View Technical Paper as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/The%20Great%20Escape%20Technical%20Paper.pdf)
 ***
 ### Sprint Burndown Charts and Completed Tasks
@@ -127,6 +131,9 @@ The key features of the EasyWay web application include:
 #### Sprint 2
 4. [Deliverable 2 Completed Tasks](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%202%20-%20completed%20task.png)
 5. [Deliverable 2 Burndown Chart](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%202%20-%20burndown.png)
+#### Sprint 3
+6. [Deliverable 3 Completed Tasks](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%203%20-%20completed%20task.JPG)
+7. [Deliverable 3 Burndown Chart](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/sprint%203%20-%20burndown.png)
 
 ### Team Working Agreement
 
