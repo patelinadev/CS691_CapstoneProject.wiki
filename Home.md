@@ -128,6 +128,7 @@ The key features of the EasyWay web application include:
 <br />1b. [Download Deliverable 3 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Slides/Sprint3-slides.pdf)
 2. [View Technical Paper as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/The%20Great%20Escape%20Technical%20Paper.pdf)
 3. [Download the Code](https://drive.google.com/file/d/1ScU02a87c7lb-C4EhtIOLeDO2gfYgg2N/view)
+4. [Download the demo video](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/demo%20vedio.mp4)
 ***
 ### Sprint Burndown Charts and Completed Tasks
 #### Sprint 0
@@ -169,5 +170,5 @@ The key features of the EasyWay web application include:
 
 #### Deployment Manual
 
-[View Deployment Manual](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Deployment%20Manual_%20Detailed%20Guide%20to%20Downloading%2C%20Unzipping%2C%20Importing%2C%20and%20Playing%20a%20Game%20in%20Unity-3.pdf) | [View Deployment Manual as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Deployment%20Manual_%20Detailed%20Guide%20to%20Downloading%2C%20Unzipping%2C%20Importing%2C%20and%20Playing%20a%20Game%20in%20Unity-3.pdf) 
+[View Deployment Manual](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Deployment%20Manual_%20Detailed%20Guide%20to%20Downloading%2C%20Unzipping%2C%20Importing%2C%20and%20Playing%20a%20Game%20in%20Unity-3.pdf) | [View Deployment Manual as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Deployment%20Manual_%20Detailed%20Guide%20to%20Downloading%2C%20Unzipping%2C%20Importing%2C%20and%20Playing%20a%20Game%20in%20Unity-3.pdf) 
 
