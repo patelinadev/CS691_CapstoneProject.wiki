@@ -107,7 +107,7 @@ The key features of the EasyWay web application include:
 > Jan 24, 2024 - Feb 08, 2024
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/tguiM3U-sdk)
 <br />1a. [View Deliverable 1 Presentation Slides online](https://docs.google.com/presentation/d/18g1mzxqDhAjlou-go45pQ8cH2gk0a7dh3dxd3373abg/edit#slide=id.g2b798482716_0_27)
-<br />1b. [Download Deliverable 1 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Sprint%200/Sprint0%20presetation.pdf)
+<br />1b. [Download Deliverable 1 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Slides/Sprint0-slides.pdf)
 #### Sprint 1
 > Feb 08, 2024 - Feb 29, 2024
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/3MIJnGXC2wk)
@@ -117,7 +117,7 @@ The key features of the EasyWay web application include:
 > Feb 29, 2024 - March 21, 2024
 1. [Watch Deliverable 2 Presentation Video](https://youtu.be/PZVvaPC4K34)
 <br />1a. [View Deliverable 2 Presentation Slides online](https://docs.google.com/presentation/d/e/2PACX-1vTWJD6Fncy098rdAAyDNXabFKKPvH-NT4mCRIcEUjwb2j2O4BAjAqXIulpEw_crZg_e_Rf-TbIrfCK1/pub?start=true&loop=false&delayms=3000)
-<br />1b. [Download Deliverable 2 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Slides/sprint2-slides.pdf)
+<br />1b. [Download Deliverable 2 Presentation Slides as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Slides/Sprint2-slides.pdf)
 2. [View Technical Paper as PDF](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/The%20Great%20Escape%20Technical%20Paper.pdf)
 
 #### Sprint 3
