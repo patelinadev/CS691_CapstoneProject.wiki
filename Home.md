@@ -83,7 +83,8 @@ The key features of the EasyWay web application include:
 
 ## Project Design
 ### Architecture Overview
-<img src="https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Architecture%20diagram.png">
+
+[Conceptual Architecture Diagram](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png) | [Sequence Diagram](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Architecture%20Diagram/Sequence%20Diagram%20.png) | [Class Diagram (UML Diagram)](https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Architecture%20Diagram/Class%20Diagram%20(UML%20Diagram).png) 
 
 ***
 
@@ -162,3 +163,10 @@ The key features of the EasyWay web application include:
 ### User Stories
 
 [View User Stories and Acceptance Criteria online](https://github.com/lialazyoaf/CS691_CapstoneProject/issues?q=is%3Aopen+is%3Aissue+label%3A%22User+Story%22) 
+
+### Application Manuals
+
+#### Deployment Manual
+
+[View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
+
