@@ -83,8 +83,10 @@ The key features of the EasyWay web application include:
 
 ## Project Design
 ### Architecture Overview
-(tbc...)
+<img src="https://github.com/lialazyoaf/CS691_CapstoneProject/blob/main/Artifacts/Architecture%20diagram.png">
+
 ***
+
 ### Languages and Tools
 1. <img src="https://github.com/lialazyoaf/CS691_CapstoneProject/raw/main/Artifacts/Wiki%20Images/tool%20icons/OiVSGhKqC9uzmQu0ShhCxpaMXPF-JjL86ncsPgmVtLzcNQZNHOHkG7tH77Dx92S2U-Yr7WBV47qJ5JyBb1QtA0KJXBJ0cclPe03dMyQF_dbcLoUjU_HHaeHlzGp0.jpg" alt="Programming Languages and Tools" width="100"/> - Utilized for programming languages and various tools.
 
